@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Lucha Caramiñal | Boxeo y Disciplina</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-6 py-4 bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
+        <div class="text-xl font-black tracking-wider text-red-600">CLUB DE LUCHA CARAMIÑAL</div>
+        <div class="hidden md:flex space-x-6 font-medium">
+            <a href="#clases" class="hover:text-red-500 transition">Disciplinas</a>
+            <a href="#horarios" class="hover:text-red-500 transition">Horarios</a>
+            <a href="#contacto" class="hover:text-red-500 transition">Contacto</a>
+        </div>
+        <a href="#contacto" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded transition text-sm">
+            INFO Y TARIFAS
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[85vh] flex items-center justify-center bg-zinc-900 text-center px-4">
+        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent opacity-90"></div>
+        <div class="relative z-10 max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4 uppercase">
+                EL DOLOR ES TEMPORAL, LA <span class="text-red-600">DISCIPLINA</span> ES PARA SIEMPRE
+            </h1>
+            <p class="text-zinc-400 text-lg md:text-xl mb-8 max-w-xl mx-auto">
+                Entrena boxeo en A Pobra do Caramiñal. Domina la técnica, mejora tu preparación física y supera tus propios límites en el ring.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#clases" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded transition text-lg uppercase tracking-wider">
+                    Ver Disciplinas
+                </a>
+                <a href="#contacto" class="border border-zinc-700 hover:border-zinc-500 font-bold py-3 px-8 rounded transition text-lg uppercase tracking-wider">
+                    Consultar Precios
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Clases / Disciplinas -->
+    <section id="clases" class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-black text-center mb-12 tracking-wide uppercase">NUESTRAS <span class="text-red-600">DISCIPLINAS</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Tarjeta 1 -->
+            <div class="bg-zinc-900 p-8 rounded-lg border border-zinc-800 hover:border-red-600 transition group">
+                <div class="text-red-600 text-3xl font-black mb-4">01</div>
+                <h3 class="text-xl font-bold mb-2 group-hover:text-red-500 transition uppercase">Boxeo de Competición</h3>
+                <p class="text-zinc-400 text-sm leading-relaxed">Para los que buscan llevar su técnica al siguiente nivel, dominar el ring y prepararse para competir de manera oficial.</p>
+            </div>
+            <!-- Tarjeta 2 -->
+            <div class="bg-zinc-900 p-8 rounded-lg border border-zinc-800 hover:border-red-600 transition group">
+                <div class="text-red-600 text-3xl font-black mb-4">02</div>
+                <h3 class="text-xl font-bold mb-2 group-hover:text-red-500 transition uppercase">Boxeo Recreativo</h3>
+                <p class="text-zinc-400 text-sm leading-relaxed">Quema calorías, aprende los fundamentos del golpeo y ponte en forma en un ambiente seguro y sin necesidad de combatir.</p>
+            </div>
+            <!-- Tarjeta 3 -->
+            <div class="bg-zinc-900 p-8 rounded-lg border border-zinc-800 hover:border-red-600 transition group">
+                <div class="text-red-600 text-3xl font-black mb-4">03</div>
+                <h3 class="text-xl font-bold mb-2 group-hover:text-red-500 transition uppercase">Preparación Física</h3>
+                <p class="text-zinc-400 text-sm leading-relaxed">Entrenamiento funcional de alta intensidad, trabajo de sacos, manoplas y fuerza diseñado para potenciar tu resistencia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horarios -->
+    <section id="horarios" class="py-20 bg-zinc-900 border-t border-zinc-800 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-black mb-12 tracking-wide uppercase">HORARIOS DE <span class="text-red-600">ENTRENAMIENTO</span></h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse bg-zinc-950 rounded-lg overflow-hidden border border-zinc-850">
+                    <thead>
+                        <tr class="bg-zinc-850 border-b border-zinc-800 text-red-500 uppercase text-xs tracking-wider">
+                            <th class="p-4 font-bold">Días</th>
+                            <th class="p-4 font-bold">Mañanas</th>
+                            <th class="p-4 font-bold">Tardes</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm divide-y divide-zinc-850">
+                        <tr>
+                            <td class="p-4 font-bold bg-zinc-900/50">Lunes a Viernes</td>
+                            <td class="p-4 text-zinc-400">09:30 - 13:00</td>
+                            <td class="p-4 text-zinc-400">16:00 - 21:30</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-bold bg-zinc-900/50">Sábados</td>
+                            <td class="p-4 text-zinc-400">10:00 - 13:00</td>
+                            <td class="p-4 text-zinc-400">Cerrado</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="bg-zinc-950 py-20 px-6 border-t border-zinc-900">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-black mb-4 tracking-wide uppercase">CONSULTA NUESTRAS <span class="text-red-600">TARIFAS</span></h2>
+                <p class="text-zinc-400 mb-6 leading-relaxed">Déjanos tus datos y te enviaremos los precios de nuestras cuotas mensuales y promociones vigentes. Además, ¡tu primer entrenamiento es gratis!</p>
+                <div class="space-y-3 text-zinc-300">
+                    <p><strong>📍 Ubicación:</strong> Dirección del Gimnasio, A Pobra do Caramiñal</p>
+                    <p><strong>📞 Teléfono:</strong> [Tu número de contacto]</p>
+                    <p><strong>✉️ Email:</strong> contacto@clubdeluchacaraminar.com</p>
+                </div>
+            </div>
+            <form class="space-y-4" action="#" method="POST">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-1">Nombre Completo</label>
+                    <input type="text" required placeholder="Tu nombre" class="w-full bg-zinc-900 border border-zinc-800 rounded p-3 text-zinc-100 focus:outline-none focus:border-red-600 transition">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-1">Teléfono de Contacto</label>
+                    <input type="tel" required placeholder="600 00 00 00" class="w-full bg-zinc-900 border border-zinc-800 rounded p-3 text-zinc-100 focus:outline-none focus:border-red-600 transition">
+                </div>
+                <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded transition uppercase tracking-wider font-black⭐">
+                    Solicitar Información y Precios
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 border-t border-zinc-900 py-8 text-center text-zinc-600 text-xs uppercase tracking-widest">
+        &copy; 2026 Club de Lucha Caramiñal. Fuerza y Disciplina.
+    </footer>
+
+</body>
+</html>
